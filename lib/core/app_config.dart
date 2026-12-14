@@ -12,7 +12,7 @@ class AppConfig {
   // Replace with your active n8n Production webhook base URL (no trailing slash)
   static const String n8nBaseUrl = String.fromEnvironment(
     'N8N_BASE_URL',
-    defaultValue: 'https://ak-1010.app.n8n.cloud/webhook',
+    defaultValue: 'https://skipz07.app.n8n.cloud/webhook/generate-plan',
   );
 
   static String get generatePlanUrl => '$n8nBaseUrl/generate-plan';
